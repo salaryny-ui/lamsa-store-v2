@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لمسة | إكسسوارات وساعات ونظارات</title>
+  <meta name="description" content="لمسة: متجر إكسسوارات — قلائد وأساور وخواتم وأقراط وساعات ونظارات شمسية.">
+  <meta name="theme-color" content="#1f5f36">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Noto+Kufi+Arabic:wght@700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div data-header></div>
+  <main id="main">
+    <section class="hero">
+      <img src="images/hero.jpg" alt="" fetchpriority="high">
+      <div class="container hero-inner">
+        <span class="hero-kicker">★ مجموعة الموسم الجديد</span>
+        <h1>إكسسوارات تُكمل إطلالتك، وتعبّر عن ذوقك</h1>
+        <p>قلائد وأساور وخواتم وساعات ونظارات مختارة بعناية — شحن مجاني للطلبات من 300 ₪.</p>
+        <div class="hero-actions"><a href="products.html" class="btn btn-gold">تسوّق الآن</a><a href="register.html" class="btn btn-ghost">أنشئ حسابك</a></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="cats-title">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">تسوّق حسب النوع</span><h2 id="cats-title">التصنيفات</h2><div class="gold-bar"></div></div></div>
+        <div class="cat-grid" data-categories></div>
+      </div>
+    </section>
+    <section class="section muted" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">مختارات لمسة</span><h2 id="featured-title">منتجات مميزة</h2><div class="gold-bar"></div></div><a href="products.html" class="link-more">كل المنتجات <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></a></div>
+        <div data-featured></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head"><div><span class="kicker">لماذا لمسة؟</span><h2 id="why-title">تسوّق بثقة</h2><div class="gold-bar"></div></div></div>
+        <div class="features">
+          <div class="feature"><span class="num">1</span><div><h3>جودة مضمونة</h3><p>كل قطعة مفحوصة ومعها ضمان يصل إلى سنتين.</p></div></div>
+          <div class="feature"><span class="num">2</span><div><h3>شحن مجاني</h3><p>للطلبات من 300 ₪، و20 ₪ فقط لما دون ذلك.</p></div></div>
+          <div class="feature"><span class="num">3</span><div><h3>كوبونات خصم</h3><p>استخدم <code>LAMSA10</code> لخصم 10% على طلبك.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-footer></div>
+  <script src="js/build/home.js" defer></script>
+</body>
+</html>

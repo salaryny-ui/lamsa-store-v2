@@ -1,0 +1,13 @@
+{
+  "name": "lamsa-store",
+  "version": "2.0.0",
+  "private": true,
+  "description": "لمسة — متجر إكسسوارات (Front-End)",
+  "scripts": {
+    "build": "esbuild js/pages/*.js --bundle --format=iife --target=es2020 --outdir=js/build",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
