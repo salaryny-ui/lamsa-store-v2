@@ -72,3 +72,4 @@
 2. ضع مجلد المشروع داخل مجلد htdocs في مسار XAMPP (مثلاً: xampp/htdocs/lamsa/v2).
 3. شغّل Apache من لوحة تحكم XAMPP.
 4. افتح المتصفح وانتقل إلى الرابط: http://localhost/lamsa/v2/
+7.  https://drive.google.com/file/d/1FG-9cFeYnUWhqg3HLdODOmO2cepoQ_TC/view?usp=sharing
